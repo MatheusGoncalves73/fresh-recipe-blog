@@ -1,0 +1,39 @@
+.footer {
+    width: 100%;
+    height: 666px;
+    background-color: var(--bg-background-first);
+    background-image: url('/assets/img/footer.png');
+    background-position: bottom center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer .wrapper-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 298px;
+    height: 320px;
+}
+
+.footer .img-brand {
+    width: 100px;
+    height: 116px;
+}
+
+.footer .nav-links {
+    text-align: center;
+}
+
+.footer .nav-link {
+    display: block;
+    text-decoration: none;
+    font-family: var(--font-heading-2);
+    font-size: 40px;
+    margin-bottom: 28px;
+    color: var(--color-headline-2);
+}
